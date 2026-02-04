@@ -1,16 +1,44 @@
-# React + Vite
+# Malloc Lab Heap Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive, educational tool for visualizing how dynamic memory allocation works. Built to help students understand the core mechanics of `malloc`, `free`, and `realloc` as taught in Carnegie Mellon's Computer Systems course (malloc lab).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Interactive memory operations** — run `malloc(size)`, `free(block)`, and `realloc(block, size)` and watch the heap update in real time
+- **Step-by-step mode** — break down each operation into individual steps (search, split, coalesce, extend) to see exactly what happens under the hood
+- **Visual heap layout** — color-coded blocks show allocated (green), free (orange), and structural blocks (prologue/epilogue) with header/footer details
+- **Educational explanations** — each operation displays a detailed explanation of the algorithm being executed
+- **Trace file support** — load `.rep` trace files to replay standard malloc lab benchmark workloads
+- **Operation log** — sidebar history of all operations performed during the session
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, Vite, plain CSS (dark theme)
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or later recommended)
+
+### Install and Run
+
+```bash
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+The app will be available at the URL printed in the terminal (typically `http://localhost:5174`).
+
+### Production Build
+
+```bash
+# Build for production
+npm run build
+
+# Preview the production build locally
+npm run preview
+```
