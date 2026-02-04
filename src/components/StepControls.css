@@ -1,0 +1,91 @@
+.step-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+.step-controls label {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mode-toggle {
+  display: flex;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mode-toggle button {
+  padding: 4px 12px;
+  border: none;
+  background: transparent;
+  color: var(--text-dim);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.mode-toggle button.active {
+  background: var(--accent);
+  color: #000;
+  font-weight: bold;
+}
+
+.mode-toggle button:hover:not(.active) {
+  background: var(--btn-hover);
+}
+
+.step-btn {
+  padding: 4px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.step-btn:hover:not(:disabled) {
+  background: var(--accent);
+  color: #000;
+}
+
+.step-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.step-info {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+/* --- Mobile --- */
+@media (max-width: 600px) {
+  .step-controls {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .mode-toggle button {
+    padding: 4px 10px;
+    font-size: 0.75rem;
+  }
+
+  .step-btn {
+    padding: 4px 12px;
+    font-size: 0.75rem;
+  }
+}

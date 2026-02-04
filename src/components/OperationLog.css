@@ -1,0 +1,58 @@
+.operation-log {
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  max-height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.operation-log h2 {
+  margin: 0 0 10px 0;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  font-weight: normal;
+}
+
+.log-entries {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+}
+
+.log-entry {
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.log-entry:last-child {
+  border-bottom: none;
+}
+
+.log-text {
+  color: var(--text-bright);
+  font-weight: bold;
+}
+
+.log-detail {
+  color: var(--text-dim);
+  word-break: break-word;
+}
+
+/* --- Mobile --- */
+@media (max-width: 600px) {
+  .operation-log {
+    padding: 12px;
+    max-height: 200px;
+  }
+
+  .log-entries {
+    font-size: 0.7rem;
+  }
+}

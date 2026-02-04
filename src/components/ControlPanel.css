@@ -1,0 +1,173 @@
+.control-panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.control-panel h2 {
+  margin: 0 0 12px 0;
+  font-size: 0.9rem;
+  color: var(--text-dim);
+  font-weight: normal;
+}
+
+.control-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+  align-items: flex-end;
+}
+
+.control-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.control-field label {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.control-field input,
+.control-field select {
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-family: 'Courier New', monospace;
+  min-width: 80px;
+}
+
+.control-field input:focus,
+.control-field select:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.btn {
+  padding: 6px 16px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--btn-bg);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: inherit;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: var(--btn-hover);
+  border-color: var(--accent);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.btn.btn-primary {
+  background: var(--accent);
+  color: #000;
+  border-color: var(--accent);
+  font-weight: bold;
+}
+
+.btn.btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.btn.btn-free {
+  border-color: var(--free-color);
+  color: var(--free-color);
+}
+
+.btn.btn-free:hover {
+  background: var(--free-color);
+  color: #000;
+}
+
+.btn.btn-realloc {
+  border-color: var(--realloc-color);
+  color: var(--realloc-color);
+}
+
+.btn.btn-realloc:hover {
+  background: var(--realloc-color);
+  color: #000;
+}
+
+.btn.btn-danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.btn.btn-danger:hover {
+  background: var(--danger);
+  color: #fff;
+}
+
+.control-divider {
+  width: 1px;
+  height: 32px;
+  background: var(--border);
+  margin: 0 4px;
+  align-self: flex-end;
+}
+
+.trace-section {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.trace-section label {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.trace-info {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+/* --- Mobile --- */
+@media (max-width: 600px) {
+  .control-panel {
+    padding: 12px;
+  }
+
+  .control-group {
+    gap: 6px;
+  }
+
+  .control-divider {
+    display: none;
+  }
+
+  .control-field input,
+  .control-field select {
+    min-width: 64px;
+    padding: 5px 8px;
+    font-size: 0.8rem;
+  }
+
+  .btn {
+    padding: 5px 12px;
+    font-size: 0.8rem;
+  }
+}

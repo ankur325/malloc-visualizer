@@ -1,0 +1,125 @@
+:root {
+  --bg: #0f1117;
+  --panel-bg: #1a1d27;
+  --border: #2d3348;
+  --text: #c8cdd8;
+  --text-bright: #e8ecf4;
+  --text-dim: #6b7280;
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --danger: #f87171;
+  --free-color: #fb923c;
+  --free-hover: #fdba74;
+  --realloc-color: #a78bfa;
+  --realloc-hover: #c4b5fd;
+  --input-bg: #111318;
+  --btn-bg: #1e2130;
+  --btn-hover: #2a2e42;
+
+  --block-alloc: #166534;
+  --block-alloc-border: #22c55e;
+  --block-free: #374151;
+  --block-free-border: #6b7280;
+  --block-special: #78350f;
+  --block-special-border: #f59e0b;
+
+  --highlight-glow: rgba(96, 165, 250, 0.5);
+  --highlight-border: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-text-size-adjust: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 12px;
+  padding: 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.app-header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-bright);
+}
+
+.app-header .subtitle {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+.main-area {
+  grid-column: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sidebar {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* --- Tablet --- */
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .main-area {
+    grid-column: 1;
+  }
+
+  .sidebar {
+    grid-column: 1;
+  }
+}
+
+/* --- Phone --- */
+@media (max-width: 600px) {
+  .app {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .app-header h1 {
+    font-size: 1rem;
+  }
+
+  .app-header .subtitle {
+    font-size: 0.7rem;
+  }
+}
